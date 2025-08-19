@@ -10,15 +10,6 @@
 ;; EC added circumference
 ;; EC added go-boom!
 
-
-
-;; A note: This was a really fun assignment. At times I was pulling my hair out
-;; trying to get this thing to work, but it was fun. I have put MANY hours (20-30 hours?) into it at this
-;; point and I am really happy with the outcome. This project GREATLY improved my programming
-;; skills in racket and how I think about programming. Thanks for all your help this semester
-;; and I look forward to compilers.
-
-;; My only outstanding question is how to get my (exit) to be more graceful in my go-boom! repl?
 ;;====================================================
 (require "syntax-procs.rkt")
 (require "datatypes.rkt")
